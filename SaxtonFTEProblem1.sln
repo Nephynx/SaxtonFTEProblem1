@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "SaxtonFTEProblem1", "SaxtonFTEProblem1.vbproj", "{4D940809-A769-42FB-8584-F1F7793D4427}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D940809-A769-42FB-8584-F1F7793D4427}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D940809-A769-42FB-8584-F1F7793D4427}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D940809-A769-42FB-8584-F1F7793D4427}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D940809-A769-42FB-8584-F1F7793D4427}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D129AE1-C5A2-4296-B017-ECD4623D9530}
+	EndGlobalSection
+EndGlobal
